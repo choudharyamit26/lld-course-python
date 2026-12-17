@@ -1,0 +1,39 @@
+---
+title: Low Level Design in Python
+description: Learn SOLID, design patterns and machine-coding problems by watching one codebase evolve.
+template: splash
+hero:
+  tagline: Learn object-oriented design the practical way — runnable Python, tests, and a write-up for every step. Free and open source.
+  actions:
+    - text: Start Part 1
+      link: /part1-game-engine/
+      icon: right-arrow
+    - text: Cheat sheet
+      link: /cheatsheet/
+      variant: secondary
+    - text: View on GitHub
+      link: https://github.com/choudharyamit26/lld-course-python
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+<CardGrid stagger>
+	<Card title="Part 1 — Game engine" icon="puzzle">
+		One tic-tac-toe AI engine, refactored over 11 chapters. SRP, DRY, Open-Closed, Liskov, ISP, DIP and
+		a dozen patterns — each chapter a complete, runnable snapshot. [Start here](/lld-course-python/part1-game-engine/).
+	</Card>
+	<Card title="Part 2 — Machine coding" icon="rocket">
+		Splitwise, a cache, an event bus and a rate limiter, from requirements to tested code, with the
+		concurrency done properly. [Open Part 2](/lld-course-python/part2-machine-coding/).
+	</Card>
+	<Card title="Part 3 — Practice" icon="pencil">
+		Logger, coupon rules, calendar, orchestration and stock trading, plus design notes for interviews.
+		[Open Part 3](/lld-course-python/part3-practice/).
+	</Card>
+	<Card title="Zero dependencies" icon="setting">
+		Standard library only, Python 3.10+. 20 test suites, 360 tests. Clone it, run
+		`python run_all_tests.py`, and start diffing chapters.
+	</Card>
+</CardGrid>

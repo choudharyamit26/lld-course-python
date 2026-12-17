@@ -6,6 +6,7 @@
 
 A hands-on, open-source guide to **object-oriented low level design (LLD)** in Python. Learn SOLID principles, design patterns and machine-coding interview problems by watching one codebase evolve — with runnable code, tests and a write-up for every step.
 
+- **Read it online:** https://choudharyamit26.github.io/lld-course-python/
 - **Zero dependencies** — standard library only (`unittest`, `concurrent.futures`, `heapq`, `decimal`, `abc`, `dataclasses`).
 - **Runnable & tested** — 20 suites, 360 tests.
 - **Learn by diffing** — each chapter is a complete snapshot, so you can see exactly what a principle changes.
@@ -78,6 +79,10 @@ Ordered logger, coupon rule engine, calendar with recurring events, orchestratio
 | `BigDecimal` | `decimal.Decimal` |
 | JUnit | `unittest.TestCase` |
 | Guice `@Singleton` | module-level instance / `functools.cache` |
+
+## Website
+
+The docs are also published as a searchable site built with [Astro Starlight](https://starlight.astro.build) (source in [`website/`](website/)).
 
 ## Contributing
 

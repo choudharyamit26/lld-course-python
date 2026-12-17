@@ -1,0 +1,18 @@
+{
+  "name": "lld-python-site",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "node scripts/sync-content.mjs && astro dev",
+    "start": "astro dev",
+    "build": "node scripts/sync-content.mjs && astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "sync": "node scripts/sync-content.mjs"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.3",
+    "astro": "^7.3.6",
+    "sharp": "^0.35.3"
+  }
+}
