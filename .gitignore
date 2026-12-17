@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+# Third-party course material kept locally only; not part of this repository
+resources/
+QUIZZES.md
