@@ -12,3 +12,5 @@ npm run build    # sync + static build into dist/
 ```
 
 Pushing to `main` deploys to GitHub Pages via `.github/workflows/deploy-site.yml`.
+
+Live site: https://choudharyamit26.github.io/lld-course-python/
